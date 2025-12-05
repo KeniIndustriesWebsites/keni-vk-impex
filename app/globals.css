@@ -1,0 +1,193 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --background: oklch(0.97 0.02 96);
+  --foreground: oklch(0.3 0.03 255);
+  --card: oklch(0.99 0.01 100);
+  --card-foreground: oklch(0.28 0.03 255);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.25 0.03 255);
+  --primary: oklch(0.32 0.05 255);
+  --primary-foreground: oklch(0.98 0.01 96);
+  --secondary: oklch(0.88 0.04 120);
+  --secondary-foreground: oklch(0.25 0.02 200);
+  --muted: oklch(0.93 0.01 100);
+  --muted-foreground: oklch(0.54 0.02 255);
+  --accent: oklch(0.74 0.13 50);
+  --accent-foreground: oklch(0.19 0.02 240);
+  --destructive: oklch(0.55 0.2 25);
+  --destructive-foreground: oklch(0.99 0 0);
+  --border: oklch(0.89 0.01 96);
+  --input: oklch(0.89 0.01 96);
+  --ring: oklch(0.35 0.06 255);
+  --chart-1: oklch(0.32 0.05 255);
+  --chart-2: oklch(0.74 0.13 50);
+  --chart-3: oklch(0.6 0.05 180);
+  --chart-4: oklch(0.45 0.05 250);
+  --chart-5: oklch(0.83 0.07 140);
+  --radius: 1rem;
+  --sidebar: oklch(0.98 0.01 100);
+  --sidebar-foreground: oklch(0.28 0.03 255);
+  --sidebar-primary: oklch(0.32 0.05 255);
+  --sidebar-primary-foreground: oklch(0.98 0.01 100);
+  --sidebar-accent: oklch(0.92 0.03 120);
+  --sidebar-accent-foreground: oklch(0.25 0.02 200);
+  --sidebar-border: oklch(0.89 0.01 96);
+  --sidebar-ring: oklch(0.32 0.05 255);
+  --surface-border: oklch(0.82 0.02 95);
+}
+
+.dark {
+  --background: oklch(0.17 0.02 255);
+  --foreground: oklch(0.96 0.02 100);
+  --card: oklch(0.22 0.02 255);
+  --card-foreground: oklch(0.96 0.02 100);
+  --popover: oklch(0.18 0.02 255);
+  --popover-foreground: oklch(0.96 0.02 100);
+  --primary: oklch(0.9 0.01 100);
+  --primary-foreground: oklch(0.22 0.02 255);
+  --secondary: oklch(0.32 0.02 220);
+  --secondary-foreground: oklch(0.95 0.01 100);
+  --muted: oklch(0.24 0.02 255);
+  --muted-foreground: oklch(0.68 0.02 200);
+  --accent: oklch(0.65 0.13 50);
+  --accent-foreground: oklch(0.12 0.02 240);
+  --border: oklch(0.28 0.02 255);
+  --input: oklch(0.28 0.02 255);
+  --ring: oklch(0.74 0.13 50);
+  --chart-1: oklch(0.9 0.01 100);
+  --chart-2: oklch(0.65 0.13 50);
+  --chart-3: oklch(0.5 0.05 180);
+  --chart-4: oklch(0.38 0.05 250);
+  --chart-5: oklch(0.75 0.07 140);
+  --sidebar: oklch(0.18 0.02 255);
+  --sidebar-foreground: oklch(0.96 0.02 100);
+  --sidebar-primary: oklch(0.74 0.13 50);
+  --sidebar-primary-foreground: oklch(0.16 0.02 245);
+  --sidebar-accent: oklch(0.28 0.02 250);
+  --sidebar-accent-foreground: oklch(0.94 0.02 100);
+  --sidebar-border: oklch(0.28 0.02 255);
+  --sidebar-ring: oklch(0.74 0.13 50);
+  --surface-border: oklch(0.35 0.02 255);
+}
+
+:root {
+  --font-sans: var(--font-sora, "Sora", "Helvetica Neue", sans-serif);
+  --font-display: var(--font-space-grotesk, "Space Grotesk", "Helvetica Neue", sans-serif);
+}
+
+@theme inline {
+  --font-sans: var(--font-sans);
+  --font-display: var(--font-display);
+  --font-mono: "JetBrains Mono", "SFMono-Regular", ui-monospace;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply relative bg-background text-foreground antialiased;
+    font-feature-settings: "ss01" on, "liga" on;
+    min-height: 100vh;
+    background-image:
+      radial-gradient(circle at 15% 20%, rgba(248, 202, 150, 0.25), transparent 45%),
+      radial-gradient(circle at 80% 0%, rgba(15, 23, 42, 0.12), transparent 55%),
+      linear-gradient(180deg, rgba(255, 255, 255, 0.95), rgba(249, 248, 243, 0.98));
+    background-attachment: fixed;
+  }
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background-image: radial-gradient(circle at 1px 1px, rgba(15, 23, 42, 0.08), transparent 0);
+    background-size: 140px 140px;
+    opacity: 0.15;
+    mix-blend-mode: multiply;
+    z-index: 0;
+  }
+  ::selection {
+    background-color: color-mix(in oklab, var(--accent), white 20%);
+    color: var(--accent-foreground);
+  }
+  main {
+    @apply relative;
+  }
+  section {
+    @apply py-4;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.04em;
+  }
+  p {
+    @apply leading-relaxed;
+  }
+}
+
+@layer utilities {
+  .card-surface {
+    @apply rounded-[1.5rem] border border-[var(--surface-border)] bg-card/90 p-8 shadow-[0_30px_120px_-70px_rgba(15,23,42,0.45)] backdrop-blur-xl;
+  }
+  .pill-link {
+    @apply inline-flex items-center gap-2 rounded-full border border-border/60 px-5 py-2 text-sm font-semibold tracking-tight text-foreground transition hover:border-foreground/40 hover:bg-foreground/5;
+  }
+  .grid-pattern {
+    background-image: linear-gradient(var(--border) 1px, transparent 1px), linear-gradient(90deg, var(--border) 1px, transparent 1px);
+    background-size: 80px 80px;
+    background-position: center;
+  }
+  .blob-lg {
+    width: 32rem;
+    height: 32rem;
+  }
+  .blob-md {
+    width: 26rem;
+    height: 26rem;
+  }
+}
