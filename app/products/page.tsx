@@ -195,7 +195,7 @@ export default function ProductsPage() {
               <div className="mt-4 space-y-3">
                 {womenswear.map((category) => (
                   <div key={category.title} className="rounded-2xl border border-border/50 bg-background/70 p-4">
-                    <div className="relative mb-3 h-60 overflow-hidden rounded-2xl border border-border/40 bg-card/60">
+                    <div className="relative mb-3 h-100 overflow-hidden rounded-2xl border border-border/40 bg-card/60">
                       {category.image?.trim() ? (
                         <Image
                           src={category.image}
