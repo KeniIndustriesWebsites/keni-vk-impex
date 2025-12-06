@@ -1,49 +1,71 @@
+import Image from "next/image"
 import Link from "next/link"
 import { Navigation } from "@/components/navigation"
 import { Footer } from "@/components/footer"
 
-const products = [
+const menswear = [
   {
-    id: 1,
-    title: "Men's readymade shirts",
-    description: "Mercerised cotton, relaxed tailoring, and modular sets for workdays.",
+    title: "Shirts",
+    description: "Mercerised cotton, Oxford, and poplin shirts with relaxed tailoring and subtle texture play.",
     priceRange: "₹299 – ₹1999",
-    label: "Menswear",
+    image: "https://wearhousewolves.in/cdn/shop/files/rn-image_picker_lib_temp_fb55c4cf-29a9-446f-96a0-559dfbf179ce_400x.jpg?v=1749848847",
   },
   {
-    id: 2,
-    title: "Women's kurtis",
-    description: "Seasonless kurtis with artisanal motifs and breathable linings.",
+    title: "T-Shirts",
+    description: "Single-jersey and pique knits with garment-dyed finishes and breathable neck tapes.",
+    priceRange: "₹249 – ₹1299",
+    image: "https://media.istockphoto.com/id/1198357914/photo/stack-of-colorful-t-shirt-isolated-on-white-background-file-contains-a-path-to-isolation.jpg?s=612x612&w=0&k=20&c=lFwPZiMkfli3u5OJAczcX30U86f1HxolTAmUl3S8X9o=",
+  },
+  {
+    title: "Trousers & Bottom Wear",
+    description: "Chinos, joggers, and denim-lite fabrics with stretch waistbands and reinforced seams.",
+    priceRange: "₹499 – ₹2499",
+    image: "https://media.istockphoto.com/id/1198357914/photo/stack-of-colorful-t-shirt-isolated-on-white-background-file-contains-a-path-to-isolation.jpg?s=612x612&w=0&k=20&c=lFwPZiMkfli3u5OJAczcX30U86f1HxolTAmUl3S8X9o=",
+  },
+  {
+    title: "Ethnic Wear",
+    description: "Kurta sets, Nehru jackets, and festive linens with tonal embroidery and clean finishes.",
+    priceRange: "₹799 – ₹2999",
+    image: "https://thumbs.dreamstime.com/b/multi-color-dress-sherwani-kurta-hanging-hangar-garment-shop-sale-multi-color-dress-sherwani-kurta-hanging-123372379.jpg",
+  },
+  {
+    title: "Winter Wear",
+    description: "Cotton fleece hoodies, quilted jackets, and wool blends calibrated for North Indian winters.",
+    priceRange: "₹999 – ₹3499",
+    image: "https://media.istockphoto.com/id/184863844/photo/coats-hanging-on-rack.jpg?s=612x612&w=0&k=20&c=MaRVLz4wXjS99Nsnhzu-P_wtc1mWBlp0fiA6g--86KU=",
+  },
+]
+
+const womenswear = [
+  {
+    title: "Kurtis & Ethnic Wear",
+    description: "Voile, muslin, and rayon kurti sets with artisanal prints and breathable linings.",
     priceRange: "₹399 – ₹2499",
-    label: "Womenswear",
+    image: "https://content.jdmagicbox.com/v2/comp/mumbai/x4/022pxx22.xx22.130720124524.b5x4/catalogue/libaaz-and-lotus-flute-powai-mumbai-women-boutiques-4mded4mns4-250.jpg",
   },
   {
-    id: 3,
-    title: "Hosiery + innerwear",
-    description: "Combed cotton socks, leggings, and loungewear engineered for stretch.",
-    priceRange: "₹149 – ₹799",
-    label: "Essentials",
+    title: "Tops & Western Wear",
+    description: "Blouses, co-ord tops, and knit tees with modern proportions and minimal trims.",
+    priceRange: "₹299 – ₹1999",
+    image: "",
   },
   {
-    id: 4,
-    title: "Leather wallets",
-    description: "Chrome-free leather wallets and belts with clean hardware.",
-    priceRange: "₹499 – ₹2999",
-    label: "Accessories",
+    title: "Bottom Wear",
+    description: "Palazzos, denim, and leggings engineered for ease, drape, and coverage.",
+    priceRange: "₹349 – ₹1999",
+    image: "https://www.cheersagar.com/images/blog/16891503099855.jpg",
   },
   {
-    id: 5,
-    title: "Casual footwear",
-    description: "Cushioned footbeds and minimalist uppers for everyday wear.",
-    priceRange: "₹699 – ₹3499",
-    label: "Footwear",
+    title: "Sarees",
+    description: "Seasonless sarees in viscose, chiffon, and cotton-silk with ready blouse options.",
+    priceRange: "₹799 – ₹3999",
+    image: "https://www.shutterstock.com/image-photo/colorful-sarees-hanging-market-shop-260nw-1361089565.jpg",
   },
   {
-    id: 6,
-    title: "Clothing accessories",
-    description: "Capsules of ties, scarves, gloves, and caps for final styling.",
-    priceRange: "₹99 – ₹999",
-    label: "Details",
+    title: "Winter Wear",
+    description: "Cardigans, shrugs, and quilted jackets with lightweight insulation and soft linings.",
+    priceRange: "₹899 – ₹3299",
+    image: "https://media.istockphoto.com/id/626856214/photo/women-clothing-fall-winter-collection.jpg?s=612x612&w=0&k=20&c=I9gqM2C3sxR6e_NgelLInb_wt5R89IT6swiy0VFhhqw=",
   },
 ]
 
@@ -65,14 +87,9 @@ const materialStories = [
     spec: "160-220 GSM",
   },
   {
-    title: "Modal hosiery",
-    detail: "Modal + spandex blends, moisture-wicking finishes, and anti-pill treatments for long wear.",
-    spec: "4-way stretch",
-  },
-  {
-    title: "Leather craft",
-    detail: "Vegetable-tanned, chrome-free hides with RFID-safe lining options for wallets and belts.",
-    spec: "Lab-tested",
+    title: "Kurtis & sets",
+    detail: "Voile, muslin, and rayon blends with artisanal prints, cotton linings, and ease-friendly cuts.",
+    spec: "XS-5XL",
   },
 ]
 
@@ -110,7 +127,7 @@ export default function ProductsPage() {
             </div>
             <div className="flex gap-3">
               {[
-                { label: "Categories", value: "20+" },
+                { label: "Key lines", value: "Mens + Womens" },
                 { label: "Drop cadence", value: "Monthly" },
               ].map((item) => (
                 <div key={item.label} className="rounded-2xl border border-border/60 px-6 py-5 text-center">
@@ -123,30 +140,88 @@ export default function ProductsPage() {
         </section>
 
         <section className="px-4 sm:px-6 lg:px-8">
-          <div className="mx-auto grid max-w-6xl gap-3 md:grid-cols-2">
-            {products.map((product) => (
-              <article
-                key={product.id}
-                className="relative flex flex-col gap-2.5 rounded-3xl border border-border/60 bg-card/85 p-4 shadow-[0_30px_90px_-70px_rgba(15,23,42,1)]"
-              >
-                <div className="relative h-48 overflow-hidden rounded-2xl bg-linear-to-br from-primary/10 via-transparent to-transparent">
-                  <div className="absolute inset-0 grid-pattern opacity-30" aria-hidden />
-                  <span className="absolute left-4 top-4 inline-flex rounded-full border border-border/60 bg-background/80 px-3 py-1 text-xs font-semibold uppercase tracking-[0.3em] text-muted-foreground">
-                    {product.label}
-                  </span>
+          <div className="mx-auto grid max-w-6xl gap-4 md:grid-cols-2">
+            <article className="rounded-[2.5rem] border border-border/70 bg-card/85 p-5">
+              <div className="flex items-center justify-between">
+                <div>
+                  <p className="text-xs uppercase tracking-[0.4em] text-muted-foreground">Segment</p>
+                  <h2 className="text-2xl font-semibold">Men&apos;s Wear</h2>
                 </div>
-                <div className="space-y-3">
-                  <h2 className="text-2xl font-semibold">{product.title}</h2>
-                  <p className="text-muted-foreground">{product.description}</p>
-                  <div className="flex items-center justify-between text-sm">
-                    <span className="font-semibold text-accent">{product.priceRange}</span>
-                    <Link href="/contact" className="pill-link">
+                <span className="rounded-full border border-border/50 px-4 py-1 text-xs font-semibold uppercase tracking-[0.3em] text-muted-foreground">
+                  6 categories
+                </span>
+              </div>
+              <div className="mt-4 space-y-3">
+                {menswear.map((category) => (
+                  <div key={category.title} className="rounded-2xl border border-border/50 bg-background/70 p-4">
+                    <div className="relative mb-3 h-100 overflow-hidden rounded-2xl border border-border/40 bg-card/60">
+                      {category.image?.trim() ? (
+                        <Image
+                          src={category.image}
+                          alt={`${category.title} showcase`}
+                          fill
+                          sizes="(min-width: 1024px) 240px, 100vw"
+                          className="object-cover"
+                        />
+                      ) : (
+                        <div className="flex h-full items-center justify-center text-xs uppercase tracking-[0.4em] text-muted-foreground">
+                          Add image
+                        </div>
+                      )}
+                    </div>
+                    <div className="flex items-center justify-between">
+                      <h3 className="text-lg font-semibold">{category.title}</h3>
+                      <span className="text-xs uppercase tracking-[0.3em] text-muted-foreground">{category.priceRange}</span>
+                    </div>
+                    <p className="mt-2 text-sm text-muted-foreground">{category.description}</p>
+                    <Link href="/contact" className="mt-3 inline-flex text-sm font-medium text-accent underline-offset-4 hover:underline">
                       Enquire
                     </Link>
                   </div>
+                ))}
+              </div>
+            </article>
+
+            <article className="rounded-[2.5rem] border border-border/70 bg-card/85 p-5">
+              <div className="flex items-center justify-between">
+                <div>
+                  <p className="text-xs uppercase tracking-[0.4em] text-muted-foreground">Segment</p>
+                  <h2 className="text-2xl font-semibold">Women&apos;s Wear</h2>
                 </div>
-              </article>
-            ))}
+                <span className="rounded-full border border-border/50 px-4 py-1 text-xs font-semibold uppercase tracking-[0.3em] text-muted-foreground">
+                  6 categories
+                </span>
+              </div>
+              <div className="mt-4 space-y-3">
+                {womenswear.map((category) => (
+                  <div key={category.title} className="rounded-2xl border border-border/50 bg-background/70 p-4">
+                    <div className="relative mb-3 h-60 overflow-hidden rounded-2xl border border-border/40 bg-card/60">
+                      {category.image?.trim() ? (
+                        <Image
+                          src={category.image}
+                          alt={`${category.title} showcase`}
+                          fill
+                          sizes="(min-width: 1024px) 240px, 100vw"
+                          className="object-cover"
+                        />
+                      ) : (
+                        <div className="flex h-full items-center justify-center text-xs uppercase tracking-[0.4em] text-muted-foreground">
+                          Add image
+                        </div>
+                      )}
+                    </div>
+                    <div className="flex items-center justify-between">
+                      <h3 className="text-lg font-semibold">{category.title}</h3>
+                      <span className="text-xs uppercase tracking-[0.3em] text-muted-foreground">{category.priceRange}</span>
+                    </div>
+                    <p className="mt-2 text-sm text-muted-foreground">{category.description}</p>
+                    <Link href="/contact" className="mt-3 inline-flex text-sm font-medium text-accent underline-offset-4 hover:underline">
+                      Enquire
+                    </Link>
+                  </div>
+                ))}
+              </div>
+            </article>
           </div>
         </section>
 
@@ -178,55 +253,11 @@ export default function ProductsPage() {
               <p className="text-sm uppercase tracking-[0.4em] text-muted-foreground">Specs & care</p>
               <h3 className="mt-3 text-2xl">Quality markers you can trust</h3>
               <ul className="mt-3 space-y-3 text-sm text-muted-foreground">
-                <li>- OEKO-TEX certified dyes and yarns in our hosiery and shirt lines.</li>
-                <li>- Double-stitch reinforcement on stress seams across garments.</li>
-                <li>- Moisture-wicking footbeds + rubberised soles for footwear staples.</li>
-                <li>- Leather goods finished with edge painting + RFID-safe pockets.</li>
+                <li>- OEKO-TEX certified dyes plus enzyme washes on every menswear batch.</li>
+                <li>- French seams, taped shoulders, and reinforced plackets for long-wear durability.</li>
+                <li>- Women's kurtis pre-shrunk with breathable linings and covered snaps for modesty.</li>
+                <li>- Each SKU ships with wash-care cards aligned to its fabric composition.</li>
               </ul>
-            </div>
-          </div>
-        </section>
-
-        <section className="px-4 sm:px-6 lg:px-8">
-          <div className="mx-auto max-w-6xl space-y-3">
-            <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
-              <div className="space-y-2">
-                <p className="text-sm uppercase tracking-[0.4em] text-muted-foreground">Material notes</p>
-                <h2 className="text-3xl sm:text-4xl">Fabric science meets fulfillment discipline</h2>
-                <p className="max-w-3xl text-muted-foreground">
-                  Each category is built on documented specs, finish recipes, and QA loops so you can merchandise with
-                  confidence.
-                </p>
-              </div>
-              <Link href="/about" className="pill-link self-start">
-                Explore our process
-              </Link>
-            </div>
-            <div className="grid gap-3 lg:grid-cols-[1.1fr_0.9fr]">
-              <div className="rounded-[2.25rem] border border-border/70 bg-card/85 p-4">
-                <div className="space-y-3">
-                  {materialStories.map((story) => (
-                    <div key={story.title} className="rounded-2xl border border-border/60 bg-background/70 p-4">
-                      <div className="flex items-center justify-between text-xs uppercase tracking-[0.4em] text-muted-foreground">
-                        <span>{story.title}</span>
-                        <span>{story.spec}</span>
-                      </div>
-                      <p className="mt-2 text-sm text-muted-foreground">{story.detail}</p>
-                    </div>
-                  ))}
-                </div>
-              </div>
-              <div className="rounded-[2.25rem] border border-border/70 bg-background/90 p-4">
-                <p className="text-sm uppercase tracking-[0.4em] text-muted-foreground">Fulfillment pillars</p>
-                <ul className="mt-3 space-y-3 text-sm text-muted-foreground">
-                  {fulfillmentPillars.map((pillar) => (
-                    <li key={pillar.label} className="rounded-2xl border border-border/50 bg-card/70 p-4">
-                      <p className="text-base font-semibold text-foreground">{pillar.label}</p>
-                      <p className="mt-1 text-sm text-muted-foreground">{pillar.description}</p>
-                    </li>
-                  ))}
-                </ul>
-              </div>
             </div>
           </div>
         </section>
