@@ -47,13 +47,13 @@ const womenswear = [
     title: "Tops & Western Wear",
     description: "Blouses, co-ord tops, and knit tees with modern proportions and minimal trims.",
     priceRange: "₹299 – ₹1999",
-    image: "",
+    image: "https://www.cheersagar.com/images/blog/16891503099855.jpg",
   },
   {
     title: "Bottom Wear",
     description: "Palazzos, denim, and leggings engineered for ease, drape, and coverage.",
     priceRange: "₹349 – ₹1999",
-    image: "https://www.cheersagar.com/images/blog/16891503099855.jpg",
+    image: "https://m.media-amazon.com/images/I/71vqzwUKRpL.jpg",
   },
   {
     title: "Sarees",
