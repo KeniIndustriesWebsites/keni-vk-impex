@@ -20,7 +20,7 @@ const menswear = [
     title: "Trousers & Bottom Wear",
     description: "Chinos, joggers, and denim-lite fabrics with stretch waistbands and reinforced seams.",
     priceRange: "₹499 – ₹2499",
-    image: "https://media.istockphoto.com/id/1198357914/photo/stack-of-colorful-t-shirt-isolated-on-white-background-file-contains-a-path-to-isolation.jpg?s=612x612&w=0&k=20&c=lFwPZiMkfli3u5OJAczcX30U86f1HxolTAmUl3S8X9o=",
+    image: "https://media.istockphoto.com/id/1218960126/photo/male-hand-choosing-black-jeans.jpg?s=612x612&w=0&k=20&c=x2zaO11NAiB00LiSZApECm5JIjv6V-r8-VinbvxbgUQ=",
   },
   {
     title: "Ethnic Wear",
