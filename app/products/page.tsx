@@ -3,108 +3,108 @@ import Link from "next/link"
 import { Navigation } from "@/components/navigation"
 import { Footer } from "@/components/footer"
 
-const menswear = [
+const furniture = [
   {
-    title: "Shirts",
-    description: "Mercerised cotton, Oxford, and poplin shirts with relaxed tailoring and subtle texture play.",
-    priceRange: "₹299 – ₹1999",
-    image: "https://wearhousewolves.in/cdn/shop/files/rn-image_picker_lib_temp_fb55c4cf-29a9-446f-96a0-559dfbf179ce_400x.jpg?v=1749848847",
+    title: "Living Room",
+    description: "Sofas, sectionals, coffee tables, and media units in contemporary and classic designs.",
+    priceRange: "₹12,000 – ₹80,000",
+    image: "https://belleze.com/cdn/shop/articles/Oval_TV_stand_and_coffee_table_5001171a-938e-4feb-8c64-d7b59b285667.jpg?v=1748420230&width=2048",
   },
   {
-    title: "T-Shirts",
-    description: "Single-jersey and pique knits with garment-dyed finishes and breathable neck tapes.",
-    priceRange: "₹249 – ₹1299",
-    image: "https://media.istockphoto.com/id/1198357914/photo/stack-of-colorful-t-shirt-isolated-on-white-background-file-contains-a-path-to-isolation.jpg?s=612x612&w=0&k=20&c=lFwPZiMkfli3u5OJAczcX30U86f1HxolTAmUl3S8X9o=",
+    title: "Dining",
+    description: "Dining tables, chairs, benches, and sideboards crafted in solid wood, metal, and engineered materials.",
+    priceRange: "₹15,000 – ₹1,20,000",
+    image: "https://m.media-amazon.com/images/I/81ZNsg6LjqL._AC_UF894%2C1000_QL80_.jpg",
   },
   {
-    title: "Trousers & Bottom Wear",
-    description: "Chinos, joggers, and denim-lite fabrics with stretch waistbands and reinforced seams.",
-    priceRange: "₹499 – ₹2499",
-    image: "https://media.istockphoto.com/id/1218960126/photo/male-hand-choosing-black-jeans.jpg?s=612x612&w=0&k=20&c=x2zaO11NAiB00LiSZApECm5JIjv6V-r8-VinbvxbgUQ=",
+    title: "Bedroom",
+    description: "Beds, wardrobes, nightstands, and dressers with storage-optimized and minimalist options.",
+    priceRange: "₹18,000 – ₹1,50,000",
+    image: "https://image.made-in-china.com/2f0j00KLnktmBMMSzD/All-in-One-Custom-Modern-Bedroom-Furniture-Nightstand-Wardrobe-Bedroom-Bed.jpg",
   },
   {
-    title: "Ethnic Wear",
-    description: "Kurta sets, Nehru jackets, and festive linens with tonal embroidery and clean finishes.",
-    priceRange: "₹799 – ₹2999",
-    image: "https://thumbs.dreamstime.com/b/multi-color-dress-sherwani-kurta-hanging-hangar-garment-shop-sale-multi-color-dress-sherwani-kurta-hanging-123372379.jpg",
+    title: "Storage & Shelving",
+    description: "Bookcases, cabinets, and modular shelving for residential and commercial applications.",
+    priceRange: "₹8,000 – ₹60,000",
+    image: "https://m.media-amazon.com/images/I/9128ChMXHKL.jpg",
   },
   {
-    title: "Winter Wear",
-    description: "Cotton fleece hoodies, quilted jackets, and wool blends calibrated for North Indian winters.",
-    priceRange: "₹999 – ₹3499",
-    image: "https://media.istockphoto.com/id/184863844/photo/coats-hanging-on-rack.jpg?s=612x612&w=0&k=20&c=MaRVLz4wXjS99Nsnhzu-P_wtc1mWBlp0fiA6g--86KU=",
+    title: "Outdoor",
+    description: "Weather-resistant seating, tables, and planters for gardens, terraces, and hospitality.",
+    priceRange: "₹10,000 – ₹75,000",
+    image: "https://m.media-amazon.com/images/I/81CcplspI5L.jpg",
   },
 ]
 
-const womenswear = [
+const lightingDecor = [
   {
-    title: "Kurtis & Ethnic Wear",
-    description: "Voile, muslin, and rayon kurti sets with artisanal prints and breathable linings.",
-    priceRange: "₹399 – ₹2499",
-    image: "https://content.jdmagicbox.com/v2/comp/mumbai/x4/022pxx22.xx22.130720124524.b5x4/catalogue/libaaz-and-lotus-flute-powai-mumbai-women-boutiques-4mded4mns4-250.jpg",
+    title: "Chandeliers & Pendants",
+    description: "Statement lighting in crystal, brass, and modern geometric forms for high-ceiling spaces.",
+    priceRange: "₹6,000 – ₹55,000",
+    image: "https://m.media-amazon.com/images/I/71bdVCJLERL._AC_UF894%2C1000_QL80_.jpg",
   },
   {
-    title: "Tops & Western Wear",
-    description: "Blouses, co-ord tops, and knit tees with modern proportions and minimal trims.",
-    priceRange: "₹299 – ₹1999",
-    image: "https://www.cheersagar.com/images/blog/16891503099855.jpg",
+    title: "Wall & Floor Lamps",
+    description: "Ambient and task lighting with adjustable arms, dimmable LEDs, and energy-efficient fixtures.",
+    priceRange: "₹2,500 – ₹18,000",
+    image: "https://m.media-amazon.com/images/I/71TbP-%2BOTpL.jpg",
   },
   {
-    title: "Bottom Wear",
-    description: "Palazzos, denim, and leggings engineered for ease, drape, and coverage.",
-    priceRange: "₹349 – ₹1999",
-    image: "https://m.media-amazon.com/images/I/71vqzwUKRpL.jpg",
+    title: "Curtains & Blinds",
+    description: "Blackout, sheer, and textured fabrics with motorized and manual track systems.",
+    priceRange: "₹4,000 – ₹35,000",
+    image: "https://www.blindstogo.com/mm-images/serenity20-greenwich-livingroom-1200-x23ixho9.jpg",
   },
   {
-    title: "Sarees",
-    description: "Seasonless sarees in viscose, chiffon, and cotton-silk with ready blouse options.",
-    priceRange: "₹799 – ₹3999",
-    image: "https://www.shutterstock.com/image-photo/colorful-sarees-hanging-market-shop-260nw-1361089565.jpg",
+    title: "Rugs & Carpets",
+    description: "Handwoven and machine-made rugs in natural fibers, viscose, and performance materials.",
+    priceRange: "₹5,000 – ₹45,000",
+    image: "https://www.rugskart.com/cdn/shop/collections/carpets-rugs-500x500.png?v=1656852802",
   },
   {
-    title: "Winter Wear",
-    description: "Cardigans, shrugs, and quilted jackets with lightweight insulation and soft linings.",
-    priceRange: "₹899 – ₹3299",
-    image: "https://media.istockphoto.com/id/626856214/photo/women-clothing-fall-winter-collection.jpg?s=612x612&w=0&k=20&c=I9gqM2C3sxR6e_NgelLInb_wt5R89IT6swiy0VFhhqw=",
+    title: "Art & Mirrors",
+    description: "Framed prints, canvas art, and decorative mirrors in contemporary and traditional styles.",
+    priceRange: "₹3,000 – ₹25,000",
+    image: "https://images.thdstatic.com/productImages/1e3a0285-57f3-4e9e-8532-1f584404110d/svn/wall-mirrors-xz-w1445p171992-64_1000.jpg",
   },
 ]
 
 const services = [
   {
-    title: "Bulk + wholesale",
-    description: "MOQ-friendly plans with staggered deliveries, custom labeling, and merchandising guidance.",
+    title: "Project orders",
+    description: "Volume pricing for hospitality, residential complexes, and commercial fit-outs with phased delivery.",
   },
   {
-    title: "Made-to-order",
-    description: "Short-run capsules for uniforms, launches, or exclusive edits with a 2-week lead time.",
+    title: "Custom sourcing",
+    description: "Specification-driven procurement for unique design briefs with factory-direct access and 6-8 week lead times.",
   },
 ]
 
 const materialStories = [
   {
-    title: "Cotton shirting",
-    detail: "Giza, Pima, and combed cotton bases with enzyme washes for a soft yet structured fall.",
-    spec: "160-220 GSM",
+    title: "Wood & engineered",
+    detail: "Solid teak, sheesham, and MDF with certified finishes for durability, aesthetic appeal, and low VOC emissions.",
+    spec: "FSC-rated",
   },
   {
-    title: "Kurtis & sets",
-    detail: "Voile, muslin, and rayon blends with artisanal prints, cotton linings, and ease-friendly cuts.",
-    spec: "XS-5XL",
+    title: "Fabric & soft goods",
+    detail: "Performance linens, velvets, and outdoor-grade textiles with stain resistance and colorfastness ratings.",
+    spec: "Martindale 30k+",
   },
 ]
 
 const fulfillmentPillars = [
   {
-    label: "Shared dashboards",
-    description: "Live status boards covering sampling, stitching, finishing, and dispatch windows.",
+    label: "Import tracking",
+    description: "Real-time updates from factory dispatch to port clearance and inland delivery milestones.",
   },
   {
-    label: "QC documentation",
-    description: "Photo-led QC packs plus wash-care cards keep store teams informed on every batch.",
+    label: "QC inspections",
+    description: "Pre-shipment factory audits plus photo documentation of finish, structure, and packaging integrity.",
   },
   {
-    label: "Aftercare",
-    description: "Post-drop replenishment alerts and sell-through recaps to plan tighter repeats.",
+    label: "Installation support",
+    description: "Assembly guides, warranty documentation, and local service contacts for post-delivery needs.",
   },
 ]
 
@@ -116,19 +116,18 @@ export default function ProductsPage() {
         <section className="px-4 pt-4 sm:px-6 lg:px-8">
           <div className="mx-auto flex max-w-6xl flex-col gap-3 lg:flex-row lg:items-end lg:justify-between">
             <div className="max-w-3xl space-y-3">
-              <p className="text-sm uppercase tracking-[0.4em] text-muted-foreground">Assortment</p>
+              <p className="text-sm uppercase tracking-[0.4em] text-muted-foreground">Product portfolio</p>
               <h1 className="text-4xl leading-tight sm:text-5xl">
-                Streamlined product stories for modern wardrobes and multi-brand retailers.
+                Comprehensive interior solutions for residential, commercial, and hospitality projects.
               </h1>
               <p className="text-muted-foreground">
-                Browse our core product lines below and connect with us for tailored packs, bulk pricing, or exclusive
-                edits aligned with your audience.
+                Browse our core product categories below and connect with us for project-specific sourcing, competitive pricing, and tailored logistics support.
               </p>
             </div>
             <div className="flex gap-3">
               {[
-                { label: "Key lines", value: "Mens + Womens" },
-                { label: "Drop cadence", value: "Monthly" },
+                { label: "Core categories", value: "Furniture + Lighting" },
+                { label: "Import cycle", value: "4-8 weeks" },
               ].map((item) => (
                 <div key={item.label} className="rounded-2xl border border-border/60 px-6 py-5 text-center">
                   <p className="text-2xl font-semibold">{item.value}</p>
@@ -145,14 +144,14 @@ export default function ProductsPage() {
               <div className="flex items-center justify-between">
                 <div>
                   <p className="text-xs uppercase tracking-[0.4em] text-muted-foreground">Segment</p>
-                  <h2 className="text-2xl font-semibold">Men&apos;s Wear</h2>
+                  <h2 className="text-2xl font-semibold">Furniture</h2>
                 </div>
                 <span className="rounded-full border border-border/50 px-4 py-1 text-xs font-semibold uppercase tracking-[0.3em] text-muted-foreground">
-                  6 categories
+                  5 categories
                 </span>
               </div>
               <div className="mt-4 space-y-3">
-                {menswear.map((category) => (
+                {furniture.map((category) => (
                   <div key={category.title} className="rounded-2xl border border-border/50 bg-background/70 p-4">
                     <div className="relative mb-3 h-100 overflow-hidden rounded-2xl border border-border/40 bg-card/60">
                       {category.image?.trim() ? (
@@ -186,14 +185,14 @@ export default function ProductsPage() {
               <div className="flex items-center justify-between">
                 <div>
                   <p className="text-xs uppercase tracking-[0.4em] text-muted-foreground">Segment</p>
-                  <h2 className="text-2xl font-semibold">Women&apos;s Wear</h2>
+                  <h2 className="text-2xl font-semibold">Lighting & Décor</h2>
                 </div>
                 <span className="rounded-full border border-border/50 px-4 py-1 text-xs font-semibold uppercase tracking-[0.3em] text-muted-foreground">
-                  6 categories
+                  5 categories
                 </span>
               </div>
               <div className="mt-4 space-y-3">
-                {womenswear.map((category) => (
+                {lightingDecor.map((category) => (
                   <div key={category.title} className="rounded-2xl border border-border/50 bg-background/70 p-4">
                     <div className="relative mb-3 h-100 overflow-hidden rounded-2xl border border-border/40 bg-card/60">
                       {category.image?.trim() ? (
@@ -228,11 +227,10 @@ export default function ProductsPage() {
         <section className="px-4 sm:px-6 lg:px-8">
           <div className="mx-auto grid max-w-6xl gap-3 lg:grid-cols-[1.1fr_0.9fr]">
             <div className="rounded-[2.25rem] border border-border/70 bg-foreground text-background p-4">
-              <p className="text-sm uppercase tracking-[0.4em] text-background/70">Ways to partner</p>
-              <h2 className="mt-3 text-3xl">Flexible programs that respect your shelf space</h2>
+              <p className="text-sm uppercase tracking-[0.4em] text-background/70">Engagement models</p>
+              <h2 className="mt-3 text-3xl">Flexible programs for projects of all scales</h2>
               <p className="mt-3 text-background/80">
-                We operate with MOQ-light options, mix-and-match cartons, and replenishment alerts so your inventory
-                stays intentional.
+                Whether you're furnishing a boutique hotel, residential tower, or retail showroom, we tailor sourcing strategies, pricing, and delivery schedules to your budget and timeline.
               </p>
               <div className="mt-3 space-y-3">
                 {services.map((service) => (
@@ -246,17 +244,17 @@ export default function ProductsPage() {
                 href="/contact"
                 className="mt-3 inline-flex items-center justify-center rounded-full bg-background px-6 py-3 text-sm font-semibold text-foreground"
               >
-                Plan a buy
+                Request quote
               </Link>
             </div>
             <div className="rounded-[2.25rem] border border-border/70 bg-card/80 p-4">
-              <p className="text-sm uppercase tracking-[0.4em] text-muted-foreground">Specs & care</p>
-              <h3 className="mt-3 text-2xl">Quality markers you can trust</h3>
+              <p className="text-sm uppercase tracking-[0.4em] text-muted-foreground">Quality standards</p>
+              <h3 className="mt-3 text-2xl">Certifications and assurance</h3>
               <ul className="mt-3 space-y-3 text-sm text-muted-foreground">
-                <li>- OEKO-TEX certified dyes plus enzyme washes on every menswear batch.</li>
-                <li>- French seams, taped shoulders, and reinforced plackets for long-wear durability.</li>
-                <li>- Women's kurtis pre-shrunk with breathable linings and covered snaps for modesty.</li>
-                <li>- Each SKU ships with wash-care cards aligned to its fabric composition.</li>
+                <li>- FSC-certified wood and low-VOC finishes on furniture and cabinetry.</li>
+                <li>- Structural load testing and joinery inspections for dining and seating categories.</li>
+                <li>- LED-rated lighting with energy-efficiency labels and 3-year replacement warranties.</li>
+                <li>- Fabric fire-retardancy ratings (BS5852) and stain-resistance treatment documentation.</li>
               </ul>
             </div>
           </div>
@@ -264,16 +262,15 @@ export default function ProductsPage() {
 
         <section className="px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-5xl rounded-[2.5rem] border border-border/70 bg-background/90 p-4 text-center">
-            <h2 className="text-3xl sm:text-4xl">Ready to align on your next collection?</h2>
+            <h2 className="text-3xl sm:text-4xl">Ready to source for your next project?</h2>
             <p className="mt-3 text-muted-foreground">
-              Share your requirements, preferred fabrics, or target price bands. We will revert with curated packs and
-              timelines within one working day.
+              Share project specifications, budgets, and timelines. We'll provide tailored product options, competitive quotes, and realistic delivery schedules within 48 hours.
             </p>
             <Link
               href="/contact"
               className="mt-3 inline-flex items-center justify-center rounded-full bg-foreground px-6 py-3 text-sm font-semibold text-background"
             >
-              Start a brief
+              Submit inquiry
             </Link>
           </div>
         </section>

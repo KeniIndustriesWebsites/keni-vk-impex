@@ -8,29 +8,29 @@ const contactCards = [
     title: "Phone",
     value: "+91 89307 00457",
     href: "tel:+918930700457",
-    helper: "Quickest response for orders and product checks",
+    helper: "Quickest response for project quotes and sourcing queries",
   },
   {
     icon: Mail,
     title: "Email",
     value: "info.vkimpex@yahoo.com",
     href: "mailto:info.vkimpex@yahoo.com",
-    helper: "Share buy sheets, catalog requests, or documents",
+    helper: "Share specifications, budget sheets, or technical documents",
   },
 ]
 
 const faqs = [
   {
     question: "What information should I include in an enquiry?",
-    answer: "Share product categories, approximate quantities, target price bands, and delivery timelines for a faster quote.",
+    answer: "Share project scope, product categories, approximate quantities, budget range, and delivery timelines for a faster quote.",
   },
   {
-    question: "Do you support private labelling?",
-    answer: "Yes. We can embed hangtags, woven labels, and packaging that matches your brand playbook.",
+    question: "Do you handle custom product specifications?",
+    answer: "Yes. We can source modified dimensions, custom finishes, and bespoke designs aligned to your project requirements.",
   },
   {
     question: "How soon can I expect a response?",
-    answer: "We acknowledge every request within one business day and share next steps within 48 hours.",
+    answer: "We acknowledge every request within one business day and share product options, pricing, and lead times within 48 hours.",
   },
 ]
 
@@ -43,10 +43,10 @@ export default function ContactPage() {
           <div className="mx-auto max-w-5xl space-y-3 text-center">
             <p className="text-sm uppercase tracking-[0.4em] text-muted-foreground">Contact</p>
             <h1 className="text-4xl sm:text-5xl">
-              Tell us about your next retail drop, bulk requirement, or bespoke capsule.
+              Tell us about your next hospitality fit-out, residential project, or custom sourcing requirement.
             </h1>
             <p className="text-muted-foreground">
-              We respond within one business day with curated suggestions, pricing, and dispatch timelines.
+              We respond within one business day with product recommendations, competitive pricing, and realistic delivery schedules.
             </p>
           </div>
         </section>
@@ -87,9 +87,9 @@ export default function ContactPage() {
 
             <div className="rounded-[2.25rem] border border-border/70 bg-foreground text-background p-4">
               <p className="text-sm uppercase tracking-[0.4em] text-background/70">Visit us</p>
-              <h2 className="mt-3 text-2xl">Map your sourcing trip</h2>
+              <h2 className="mt-3 text-2xl">Plan a sourcing consultation</h2>
               <p className="mt-3 text-background/80">
-                Book an appointment and experience our capsule racks, fabric swatches, and finishing process.
+                Book an appointment to review product samples, discuss material specifications, and understand our import workflows.
               </p>
               <div className="mt-3 rounded-2xl bg-background/10 p-4">
                 <div className="flex items-center gap-3 text-sm text-background">
@@ -110,7 +110,7 @@ export default function ContactPage() {
             <div className="space-y-2 text-center">
               <p className="text-sm uppercase tracking-[0.4em] text-muted-foreground">FAQ</p>
               <h2 className="text-3xl">Quick answers before you call</h2>
-              <p className="text-muted-foreground">These are the questions we hear most often from new retail partners.</p>
+              <p className="text-muted-foreground">These are the questions we hear most often from project teams and procurement managers.</p>
             </div>
             <div className="grid gap-3 md:grid-cols-3">
               {faqs.map((faq) => (
@@ -125,10 +125,9 @@ export default function ContactPage() {
 
         <section className="px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-5xl rounded-[2.5rem] border border-border/70 bg-background/80 p-4 text-center">
-            <h2 className="text-3xl">Need help planning a bulk order?</h2>
+            <h2 className="text-3xl">Need help planning a bulk import?</h2>
             <p className="mt-3 text-muted-foreground">
-              Send us your preferred silhouettes, quantities, and timelines. We'll curate assortments, share pack shots,
-              and align logistics in one thread.
+              Send us your product categories, quantities, specifications, and timelines. We'll curate options, share detailed quotes, and coordinate logistics in one streamlined thread.
             </p>
             <div className="mt-3 flex flex-col gap-3 sm:flex-row sm:justify-center">
               <a href="tel:+918930700457" className="rounded-full bg-foreground px-6 py-3 text-sm font-semibold text-background">

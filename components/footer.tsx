@@ -24,7 +24,7 @@ export function Footer() {
               </div>
             </div>
             <p className="text-sm text-muted-foreground">
-              We curate minimal, quality-first garments and accessories with transparent sourcing and agile dispatch.
+              We source and import premium furniture, lighting, textiles, and décor products with transparent logistics and reliable quality control.
             </p>
             <Link href="/about" className="pill-link inline-flex w-fit">
               Read more
@@ -62,7 +62,7 @@ export function Footer() {
 
         <div className="mt-2.5 flex flex-col gap-2 border-t border-border/60 pt-2.5 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
           <p>© {new Date().getFullYear()} VK IMPEX. All rights reserved.</p>
-          <p>Retail trading | Hosiery | Footwear | Accessories</p>
+          <p>Interior products | Furniture | Lighting | Textiles & Décor</p>
         </div>
       </div>
     </footer>

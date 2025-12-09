@@ -8,9 +8,9 @@ const sora = Sora({ subsets: ["latin"], variable: "--font-sora", display: "swap"
 const spaceGrotesk = Space_Grotesk({ subsets: ["latin"], variable: "--font-space-grotesk", display: "swap" })
 
 export const metadata: Metadata = {
-  title: "VK IMPEX - Quality Garments & Fashion",
+  title: "VK IMPEX - Interior & Décor Products",
   description:
-    "Premium retail trading of readymade garments, hosiery, footwear, leather goods, and clothing accessories since 2021",
+    "Trading and importing of premium furniture, lighting, textiles, and décor products for residential, hospitality, and commercial projects since 2021",
   generator: "v0.app",
   icons: {
     icon: [

@@ -3,41 +3,41 @@ import { Footer } from "@/components/footer"
 
 const differentiators = [
   {
-    title: "Thoughtful sourcing",
-    description: "We collaborate with certified mills for breathable cottons, modal blends, and chrome-free leather.",
+    title: "Global sourcing network",
+    description: "Direct partnerships with verified manufacturers across Italy, China, Vietnam, and India ensure quality and competitive pricing.",
   },
   {
-    title: "Retail intelligence",
-    description: "Data-led buys ensure tight SKU curation so partners carry only what moves in their city.",
+    title: "Project-focused approach",
+    description: "We align product selection with project timelines, budgets, and design briefs for seamless execution.",
   },
   {
-    title: "Agile fulfillment",
-    description: "Modular inventory and in-house finishing help us dispatch custom mixes within 72 hours.",
+    title: "End-to-end logistics",
+    description: "From factory QC to customs clearance and inland delivery, we coordinate every touchpoint for on-time fulfillment.",
   },
 ]
 
 const milestones = [
-  { year: "2021", title: "Launch", detail: "Opened VK IMPEX with a 600 sq. ft. capsule studio in Kaithal." },
-  { year: "2022", title: "Category expansion", detail: "Added hosiery, lounge sets, and a leather accessory line." },
-  { year: "2024", title: "Regional network", detail: "Supplying 25+ multi-brand outlets across Haryana and Punjab." },
+  { year: "2021", title: "Launch", detail: "Established VK IMPEX as a specialty importer of interior furnishings in Kaithal." },
+  { year: "2022", title: "Portfolio expansion", detail: "Added lighting, textiles, and decorative accessories to complement furniture lines." },
+  { year: "2024", title: "Pan-India network", detail: "Now serving 30+ design firms, retailers, and hospitality projects across North and Central India." },
 ]
 
 const studioPractices = [
   {
-    title: "Capsule architecture",
-    description: "We break down buys into hero, core, and accent SKUs so shelves stay intentional without overstocking.",
+    title: "Vendor due diligence",
+    description: "All suppliers undergo compliance audits for production capacity, quality systems, and ethical labor practices.",
   },
   {
-    title: "Material governance",
-    description: "Every fabric roll is batch-coded, lab-tested, and tracked through finishing for full traceability.",
+    title: "Material traceability",
+    description: "Wood, metal, fabric, and composite materials are tracked with certifications for sustainability and safety.",
   },
   {
-    title: "Visual merchandising",
-    description: "Lookbooks include signage, rack plans, and styling notes to shorten in-store execution time.",
+    title: "Project documentation",
+    description: "Technical drawings, installation guides, and warranty terms are bundled with every order for client clarity.",
   },
   {
-    title: "Post-launch care",
-    description: "We run replenishment audits and returns analysis to refine the next drop with real data.",
+    title: "Post-delivery support",
+    description: "We provide replacement parts, repair guidance, and reorder coordination to ensure long-term satisfaction.",
   },
 ]
 
@@ -50,11 +50,10 @@ export default function AboutPage() {
           <div className="mx-auto max-w-5xl space-y-3">
             <p className="text-sm uppercase tracking-[0.4em] text-muted-foreground">Our story</p>
             <h1 className="text-4xl leading-tight text-balance sm:text-5xl">
-              VK IMPEX is a minimal retail house delivering grounded, quality-first garments and accessories since 2021.
+              VK IMPEX is a trusted trading house specializing in premium interior and décor products since 2021.
             </h1>
             <p className="text-muted-foreground">
-              We are rooted in Kaithal, Haryana, with a focus on ready-to-wear garments, hosiery, footwear, and leather
-              goods tailored for boutique curators, departmental stores, and purposeful wardrobes.
+              Based in Kaithal, Haryana, we import and distribute furniture, lighting, textiles, and decorative accents for residential, commercial, and hospitality projects across India.
             </p>
           </div>
         </section>
@@ -62,17 +61,15 @@ export default function AboutPage() {
         <section className="px-4 sm:px-6 lg:px-8">
           <div className="mx-auto grid max-w-6xl gap-3 lg:grid-cols-[1.2fr_0.8fr]">
             <div className="space-y-3 rounded-[2.25rem] border border-border/70 bg-card/80 p-4 shadow-[0_40px_120px_-80px_rgba(15,23,42,1)]">
-              <h2 className="text-3xl">Designing calm retail moments</h2>
+              <h2 className="text-3xl">Curating thoughtful interior spaces</h2>
               <p className="text-muted-foreground">
-                Our in-house curation desk balances silhouettes, color stories, and price ladders so that every delivery
-                feels intentional. From combed-cotton shirts to modular lounge sets, each product is tested for fit,
-                hand-feel, and longevity before reaching shelves.
+                Our sourcing team evaluates manufacturers for design integrity, material quality, and production ethics. From sculptural lighting to handcrafted furniture, each product is selected for durability, aesthetic coherence, and competitive value before reaching our partners.
               </p>
               <div className="grid gap-2.5 sm:grid-cols-3">
                 {[
-                  { label: "Product families", value: "20+" },
-                  { label: "Partner stores", value: "25" },
-                  { label: "Average dispatch", value: "72 hrs" },
+                  { label: "Product lines", value: "15+" },
+                  { label: "Trade partners", value: "30" },
+                  { label: "Lead time", value: "5-7 days" },
                 ].map((stat) => (
                   <div key={stat.label} className="rounded-2xl border border-border/50 bg-background/60 p-4">
                     <p className="text-2xl font-semibold">{stat.value}</p>
@@ -81,13 +78,12 @@ export default function AboutPage() {
                 ))}
               </div>
             </div>
-
+            {/* need black text here */}
             <div className="card-surface space-y-2.5 bg-foreground text-black">
-              <p className="text-xs uppercase tracking-[0.4em] text-black/70">Ethos</p>
-              <h3 className="text-2xl">Fair trade, transparent processes</h3>
+              <p className="text-xs uppercase tracking-[0.4em] text-black/70">Values</p>
+              <h3 className="text-2xl">Transparency & reliability</h3>
               <p className="text-black/80">
-                Every supplier undergoes compliance checks for labor practices, and we share wash-care + material
-                breakdowns with retailers to maintain transparency at point of sale.
+                Every supplier undergoes third-party audits for compliance, and we share full material specs, lead times, and warranty terms with clients to ensure informed purchasing decisions.
               </p>
               <div className="rounded-2xl border border-background/30 bg-background/10 p-4 text-sm text-black/80">
                 House-1265, Near Govt High School, Dhand (9), Kaithal, Haryana | Pin 136020
@@ -99,11 +95,10 @@ export default function AboutPage() {
         <section className="px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-6xl space-y-3">
             <div className="space-y-2">
-              <p className="text-sm uppercase tracking-[0.4em] text-muted-foreground">Studio rituals</p>
-              <h2 className="text-3xl sm:text-4xl">Systems that keep every drop aligned</h2>
+              <p className="text-sm uppercase tracking-[0.4em] text-muted-foreground">Operational excellence</p>
+              <h2 className="text-3xl sm:text-4xl">Systems that ensure quality and punctuality</h2>
               <p className="max-w-3xl text-muted-foreground">
-                Beyond sourcing, we obsess over the soft systems—documentation, rack plans, and replenishment cadences—that
-                make it easy for partners to tell clear product stories.
+                Beyond procurement, we maintain rigorous documentation, inspection protocols, and delivery coordination to keep every project on track and within budget.
               </p>
             </div>
             <div className="grid gap-3 md:grid-cols-2">
@@ -122,11 +117,10 @@ export default function AboutPage() {
             <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
               <div>
                 <p className="text-sm uppercase tracking-[0.4em] text-muted-foreground">Why partner with us</p>
-                <h2 className="text-3xl sm:text-4xl">Calibrated systems for design-forward retail</h2>
+                <h2 className="text-3xl sm:text-4xl">Proven systems for design-driven projects</h2>
               </div>
               <p className="max-w-2xl text-muted-foreground">
-                Our team obsesses over ratios—core classics vs. novelty, margin tiers, and pack sizes—to ensure every
-                delivery holds meaning for the floor and the end wearer.
+                Our team balances aesthetics with budget realities, timelines, and scale—ensuring every order delivers value without compromise on quality or design intent.
               </p>
             </div>
             <div className="grid gap-3 md:grid-cols-3">
@@ -161,9 +155,9 @@ export default function AboutPage() {
 
         <section className="px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-5xl rounded-[2.5rem] border border-border/70 bg-foreground text-background p-4 text-center">
-            <h2 className="text-3xl">We build quiet confidence pieces</h2>
+            <h2 className="text-3xl">We source with intent and integrity</h2>
             <p className="mt-2.5 text-background/80">
-              Share your merchandising goals and we will map capsule ideas, MOQ-friendly runs, and delivery timelines.
+              Share your project brief or product requirements and we'll map sourcing options, competitive pricing, and realistic delivery timelines.
             </p>
             <a
               href="tel:+918930700457"
