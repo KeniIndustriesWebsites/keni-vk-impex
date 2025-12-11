@@ -5,31 +5,31 @@ import { ArrowRight, Sparkles, MoveRight } from "lucide-react"
 
 const collections = [
   {
-    label: "Furniture",
-    title: "Living & Dining",
-    description: "Curated sofas, chairs, tables, and storage units blending form, durability, and contemporary design.",
-    metric: "200+ SKUs in stock",
+    label: "Rugs",
+    title: "Floor Coverings",
+    description: "Chindi, jute braided, woven, and printed rugs in various sizes and patterns for every interior style.",
+    metric: "5 distinct styles",
     tint: "from-primary/15 via-primary/5 to-transparent",
   },
   {
-    label: "Lighting",
-    title: "Ambient & Task",
-    description: "Chandeliers, pendants, and wall sconces that balance aesthetics with energy-efficient technology.",
-    metric: "LED + smart options",
+    label: "Cushions",
+    title: "Comfort & Style",
+    description: "Designer, macrame, printed, knitted, woven, and tufted cushions for enhanced comfort and décor.",
+    metric: "Premium fabrics",
     tint: "from-accent/20 via-accent/5 to-transparent",
   },
   {
-    label: "Textiles",
-    title: "Soft Furnishings",
-    description: "Premium curtains, cushions, rugs, and throws in natural fibers and performance fabrics.",
-    metric: "Custom sizing available",
+    label: "Bathmats",
+    title: "Bathroom Essentials",
+    description: "Comprehensive range from 2pcs sets to luxury bathmats in microfiber, woven, and shaped designs.",
+    metric: "11 categories",
     tint: "from-secondary/30 via-secondary/10 to-transparent",
   },
   {
-    label: "Décor",
-    title: "Accents & Art",
-    description: "Vases, mirrors, wall art, and decorative objects that add character to residential and commercial spaces.",
-    metric: "Imported + local craft",
+    label: "Storage",
+    title: "Organization Solutions",
+    description: "Jute, macrame, and woven baskets plus designer poufs and stools for stylish storage needs.",
+    metric: "Natural materials",
     tint: "from-foreground/10 via-foreground/5 to-transparent",
   },
 ]
@@ -37,17 +37,17 @@ const collections = [
 const highlights = [
   {
     title: "Trade network",
-    description: "Serving interior designers, architects, and retail showrooms across North India.",
+    description: "Serving home décor retailers, interior designers, and boutique stores across North India.",
     value: "30+ partners",
   },
   {
     title: "Import sourcing",
-    description: "Direct partnerships with manufacturers in Italy, China, and Southeast Asia for competitive pricing.",
+    description: "Direct partnerships with textile manufacturers in India, China, and Southeast Asia for competitive pricing.",
     value: "Global reach",
   },
   {
     title: "Quality assurance",
-    description: "Every shipment is inspected for finish quality, structural integrity, and compliance with specs.",
+    description: "Every shipment is inspected for fabric quality, colorfastness, and compliance with safety standards.",
     value: "6-point check",
   },
 ]
@@ -84,10 +84,10 @@ export default function Home() {
               </span>
               <div className="space-y-2.5">
                 <h1 className="text-4xl leading-tight text-balance sm:text-5xl lg:text-6xl">
-                  Premium interior & décor products for residential and commercial spaces.
+                  Premium home textiles and accessories for modern living spaces.
                 </h1>
                 <p className="text-lg text-muted-foreground">
-                  VK IMPEX specializes in trading and importing high-quality furniture, lighting, textiles, and decorative accents with transparent sourcing, competitive pricing, and reliable logistics for designers, retailers, and project buyers.
+                  VK IMPEX specializes in trading and importing high-quality rugs, cushions, bathmats, throws, storage solutions, and home essentials with transparent sourcing, competitive pricing, and reliable logistics for retailers, designers, and home décor enthusiasts.
                 </p>
               </div>
               <div className="flex flex-wrap items-center gap-3">
@@ -105,7 +105,7 @@ export default function Home() {
               <div className="flex flex-wrap gap-3 border-t border-border/60 pt-3 text-sm">
                 {[{
                   label: "Product categories",
-                  value: "15+",
+                  value: "35+",
                 },
                 {
                   label: "Cities served",
@@ -126,9 +126,9 @@ export default function Home() {
             <div className="card-surface space-y-3">
               <div>
                 <p className="text-sm uppercase tracking-[0.4em] text-muted-foreground">Featured collection</p>
-                <h2 className="mt-3 text-2xl font-semibold">Modern Minimal Series</h2>
+                <h2 className="mt-3 text-2xl font-semibold">Natural Living Series</h2>
                 <p className="text-sm text-muted-foreground">
-                  Clean lines, natural materials, and muted palettes designed for contemporary living and hospitality spaces.
+                  Eco-friendly textiles in natural fibers with contemporary patterns designed for sustainable and stylish living.
                 </p>
               </div>
               <div className="space-y-2.5">
@@ -155,9 +155,9 @@ export default function Home() {
             <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
               <div className="space-y-3">
                 <p className="text-sm uppercase tracking-[0.4em] text-muted-foreground">Product range</p>
-                <h2 className="text-3xl sm:text-4xl">Curated interior solutions across categories</h2>
+                <h2 className="text-3xl sm:text-4xl">Curated home textile collections across categories</h2>
                 <p className="max-w-2xl text-muted-foreground">
-                  Timeless design meets quality manufacturing. Every product is sourced for durability, aesthetic appeal, and competitive pricing to serve both residential and commercial projects.
+                  Timeless design meets quality craftsmanship. Every textile product is sourced for comfort, durability, and aesthetic appeal to enhance modern living spaces.
                 </p>
               </div>
               <Link href="/products" className="pill-link self-start">
@@ -219,9 +219,9 @@ export default function Home() {
             <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
               <div className="space-y-3">
                 <p className="text-sm uppercase tracking-[0.4em] text-background/70">Trade partnerships</p>
-                <h2 className="text-3xl sm:text-4xl">Looking for a reliable interior products supplier?</h2>
+                <h2 className="text-3xl sm:text-4xl">Looking for a reliable home textile supplier?</h2>
                 <p className="text-background/80">
-                  Share your project requirements or stocking plan and we'll provide sourcing options, samples, competitive quotes, and delivery timelines in one streamlined conversation.
+                  Share your product requirements or stocking plan and we'll provide sourcing options, samples, competitive quotes, and delivery timelines in one streamlined conversation.
                 </p>
               </div>
               <div className="flex flex-col gap-3 text-foreground">

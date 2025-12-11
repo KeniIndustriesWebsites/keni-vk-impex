@@ -1,71 +1,206 @@
-import Image from "next/image"
 import Link from "next/link"
 import { Navigation } from "@/components/navigation"
 import { Footer } from "@/components/footer"
+import { AccordionSection } from "@/components/accordion"
 
-const furniture = [
+const rugs = [
   {
-    title: "Living Room",
-    description: "Sofas, sectionals, coffee tables, and media units in contemporary and classic designs.",
-    priceRange: "₹12,000 – ₹80,000",
-    image: "https://belleze.com/cdn/shop/articles/Oval_TV_stand_and_coffee_table_5001171a-938e-4feb-8c64-d7b59b285667.jpg?v=1748420230&width=2048",
+    title: "Chindi Rug",
+    description: "Eco-friendly rugs made from recycled cotton strips, perfect for casual and bohemian interiors.",
+    priceRange: "₹800 – ₹3,500",
+    image: "https://m.media-amazon.com/images/I/81-Vq7TfpmL.jpg",
   },
   {
-    title: "Dining",
-    description: "Dining tables, chairs, benches, and sideboards crafted in solid wood, metal, and engineered materials.",
-    priceRange: "₹15,000 – ₹1,20,000",
-    image: "https://m.media-amazon.com/images/I/81ZNsg6LjqL._AC_UF894%2C1000_QL80_.jpg",
+    title: "Jute Braided Rug",
+    description: "Natural jute fiber rugs with intricate braided patterns, ideal for rustic and coastal themes.",
+    priceRange: "₹1,200 – ₹5,000",
+    image: "https://images-cdn.ubuy.co.in/6454a16d15241f3e39656c89-gautam-rugs-bordered-natural-jute.jpg",
   },
   {
-    title: "Bedroom",
-    description: "Beds, wardrobes, nightstands, and dressers with storage-optimized and minimalist options.",
-    priceRange: "₹18,000 – ₹1,50,000",
-    image: "https://image.made-in-china.com/2f0j00KLnktmBMMSzD/All-in-One-Custom-Modern-Bedroom-Furniture-Nightstand-Wardrobe-Bedroom-Bed.jpg",
+    title: "Woven Rug",
+    description: "Handwoven rugs in cotton and wool blends with geometric and traditional patterns.",
+    priceRange: "₹2,000 – ₹8,000",
+    image: "https://www.obeetee.in/cdn/shop/collections/Handwoven-min.jpg?v=1649238482&width=2048",
   },
   {
-    title: "Storage & Shelving",
-    description: "Bookcases, cabinets, and modular shelving for residential and commercial applications.",
-    priceRange: "₹8,000 – ₹60,000",
-    image: "https://m.media-amazon.com/images/I/9128ChMXHKL.jpg",
+    title: "Jute Woven Rug",
+    description: "Durable jute rugs with tight weave construction, suitable for high-traffic areas.",
+    priceRange: "₹1,500 – ₹6,000",
+    image: "https://fabnatura.com/cdn/shop/products/4_44c75507-ada1-4e92-b90f-474a251371cb.jpg?v=1667364062&width=1445",
   },
   {
-    title: "Outdoor",
-    description: "Weather-resistant seating, tables, and planters for gardens, terraces, and hospitality.",
-    priceRange: "₹10,000 – ₹75,000",
-    image: "https://m.media-amazon.com/images/I/81CcplspI5L.jpg",
+    title: "Printed Rug",
+    description: "Machine-printed rugs with vibrant colors and contemporary designs for modern spaces.",
+    priceRange: "₹1,000 – ₹4,500",
+    image: "https://m.media-amazon.com/images/I/81KAsBekbhL.jpg",
   },
 ]
 
-const lightingDecor = [
+const cushions = [
   {
-    title: "Chandeliers & Pendants",
-    description: "Statement lighting in crystal, brass, and modern geometric forms for high-ceiling spaces.",
-    priceRange: "₹6,000 – ₹55,000",
-    image: "https://m.media-amazon.com/images/I/71bdVCJLERL._AC_UF894%2C1000_QL80_.jpg",
+    title: "Designer Cushions",
+    description: "Premium cushions with exclusive patterns and luxury fabrics for sophisticated interiors.",
+    priceRange: "₹800 – ₹2,500",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9sgO6OodX8uj_spjv_2LoCE7L801ms1kT4g&s",
   },
   {
-    title: "Wall & Floor Lamps",
-    description: "Ambient and task lighting with adjustable arms, dimmable LEDs, and energy-efficient fixtures.",
-    priceRange: "₹2,500 – ₹18,000",
-    image: "https://m.media-amazon.com/images/I/71TbP-%2BOTpL.jpg",
+    title: "Macrame Cushions",
+    description: "Handcrafted macrame cushions with intricate knotwork designs for bohemian decor.",
+    priceRange: "₹600 – ₹2,000",
+    image: "https://homedecorzstore.com/wp-content/plugins/phastpress/phast.php/c2VydmljZT1pbWFnZXMmc3JjPWh0dHBzJTNBJTJGJTJGaG9tZWRlY29yenN0b3JlLmNvbSUyRndwLWNvbnRlbnQlMkZ1cGxvYWRzJTJGMjAyMSUyRjA5JTJGSU1HXzY4MjYuanBnJmNhY2hlTWFya2VyPTE3NTAxNzMwMzMtODMwNTY2JnRva2VuPTc2Zjc4YjU2NDMxMDIwYTY.q.jpg",
   },
   {
-    title: "Curtains & Blinds",
-    description: "Blackout, sheer, and textured fabrics with motorized and manual track systems.",
-    priceRange: "₹4,000 – ₹35,000",
-    image: "https://www.blindstogo.com/mm-images/serenity20-greenwich-livingroom-1200-x23ixho9.jpg",
+    title: "Printed & Knitted Cushions",
+    description: "Soft knitted and printed cushions in various textures and contemporary patterns.",
+    priceRange: "₹400 – ₹1,500",
+    image: "https://m.media-amazon.com/images/I/71WzejMNNLL._AC_UF894,1000_QL80_.jpg",
   },
   {
-    title: "Rugs & Carpets",
-    description: "Handwoven and machine-made rugs in natural fibers, viscose, and performance materials.",
-    priceRange: "₹5,000 – ₹45,000",
-    image: "https://www.rugskart.com/cdn/shop/collections/carpets-rugs-500x500.png?v=1656852802",
+    title: "Woven Cushions",
+    description: "Traditional woven cushions in natural fibers with ethnic and geometric motifs.",
+    priceRange: "₹500 – ₹1,800",
+    image: "https://www.jiomart.com/images/product/original/rveuxcbpdf/nature4u-home-boho-hand-woven-throw-cushion-covers-set-of-2-size-18-x-18-product-images-orveuxcbpdf-p602956870-0-202307051734.jpg?im=Resize=(420,420)",
   },
   {
-    title: "Art & Mirrors",
-    description: "Framed prints, canvas art, and decorative mirrors in contemporary and traditional styles.",
-    priceRange: "₹3,000 – ₹25,000",
-    image: "https://images.thdstatic.com/productImages/1e3a0285-57f3-4e9e-8532-1f584404110d/svn/wall-mirrors-xz-w1445p171992-64_1000.jpg",
+    title: "Tufted Cushions",
+    description: "Plush tufted cushions with button details and rich textures for comfort and style.",
+    priceRange: "₹700 – ₹2,200",
+    image: "https://ikiru.in/cdn/shop/products/buy-cushion-cover-multi-colour-cotton-abstract-tufted-cushion-cover-for-living-room-and-home-by-sashaa-world-on-ikiru-online-store-4.jpg?v=1739204544&width=540",
+  },
+]
+
+const bathmats = [
+  {
+    title: "Luxury Bathmats",
+    description: "Premium quality bathmats with superior absorbency and plush comfort.",
+    priceRange: "₹800 – ₹3,000",
+    image: "https://m.media-amazon.com/images/I/81vSEefvOXL._AC_UF894,1000_QL80_.jpg",
+  },
+  {
+    title: "JQ & Woven Bathmats",
+    description: "Jacquard and woven bathmats with intricate patterns and durable construction.",
+    priceRange: "₹700 – ₹2,500",
+    image: "https://vardhmancreations.com/admincms/images/TP-GlsVtFESoC1H-ssss1.jpg",
+  },
+  {
+    title: "Microfiber Bathmat",
+    description: "Quick-dry microfiber bathmats with excellent water absorption and easy maintenance.",
+    priceRange: "₹400 – ₹1,500",
+    image: "https://rukminim2.flixcart.com/image/480/640/xif0q/mat/m/4/o/medium-microfiber-bath-mat-super-absorbent-anti-skid-mats-for-original-imagsggqayea7jbg.jpeg?q=90",
+  },
+  {
+    title: "Reversible Bathmat",
+    description: "Dual-sided bathmats offering two different designs or colors in one product.",
+    priceRange: "₹500 – ₹1,800",
+    image: "https://m.media-amazon.com/images/I/81OL2FY-u-L._AC_UF894,1000_QL80_.jpg",
+  },
+  {
+    title: "Promotional Bathmats",
+    description: "Cost-effective bathmats perfect for bulk orders and promotional purposes.",
+    priceRange: "₹200 – ₹800",
+    image: "https://vardhmancreations.com/admincms/images/TP-I6buD0jVsQe9-VCP%20BM%20100497%20Cotton%20Tufted%20Bathmats%20With%20Tassels%2040x60%20cm%20Rust%20-%20White.JPG",
+  },
+  {
+    title: "Shaped Bathmat",
+    description: "Uniquely shaped bathmats including oval, round, and contoured designs.",
+    priceRange: "₹600 – ₹2,200",
+    image: "https://cpimg.tistatic.com/05083850/b/5/Floral-Shaped-Bath-Mat.jpg",
+  },
+  {
+    title: "Multi Bathmats",
+    description: "Multi-piece bathmat sets for comprehensive bathroom floor coverage.",
+    priceRange: "₹800 – ₹3,500",
+    image: "https://5.imimg.com/data5/KL/BB/GLADMIN-22111537/multi-bath-mats-500x500.jpg",
+  },
+]
+
+const throws = [
+  {
+    title: "Textured Throws",
+    description: "Cozy throws with rich textures including cable knit, waffle weave, and chunky patterns.",
+    priceRange: "₹800 – ₹3,000",
+    image: "https://m.media-amazon.com/images/I/91UkTEu-VeL._AC_UF894,1000_QL80_.jpg",
+  },
+  {
+    title: "Tufted Throw",
+    description: "Luxurious tufted throws with dimensional texture and premium comfort.",
+    priceRange: "₹1,200 – ₹4,000",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyVBx4DmZZmCAWWA65SGYYAAAN-vquqiK2qg&s",
+  },
+  {
+    title: "Woven Throw",
+    description: "Traditional woven throws in natural fibers with classic and contemporary patterns.",
+    priceRange: "₹900 – ₹3,500",
+    image: "https://thoppia.com/wp-content/uploads/2019/12/Handwoven-Cotton-Throw-GreyYellow.jpg",
+  },
+]
+
+const poufsStorage = [
+  {
+    title: "Designer Poufs",
+    description: "Stylish poufs with contemporary designs perfect for modern living spaces.",
+    priceRange: "₹2,000 – ₹8,000",
+    image: "https://5.imimg.com/data5/CS/JF/GLADMIN-41674558/designer-poufs-500x500.png",
+  },
+  {
+    title: "Jute & Stools",
+    description: "Natural jute poufs and stools combining functionality with eco-friendly materials.",
+    priceRange: "₹1,500 – ₹5,000",
+    image: "https://m.media-amazon.com/images/I/61Q7dB7es4L._AC_UF894,1000_QL80_.jpg",
+  },
+  {
+    title: "Macrame Poufs",
+    description: "Handcrafted macrame poufs with intricate knotwork and bohemian appeal.",
+    priceRange: "₹1,800 – ₹6,000",
+    image: "https://su-kham.com/cdn/shop/products/Beige-Macrame-Pouf-Ottoman-Sukham-Home-Wood-Furniture-Online-1.jpg?v=1682054430",
+  },
+]
+
+const storage = [
+  {
+    title: "Jute Baskets",
+    description: "Eco-friendly jute storage baskets in various sizes for organized living.",
+    priceRange: "₹400 – ₹2,000",
+    image: "https://m.media-amazon.com/images/I/811hYXo1y+L._AC_UF1000,1000_QL80_.jpg",
+  },
+  {
+    title: "Macrame Baskets",
+    description: "Handwoven macrame storage baskets combining functionality with artistic design.",
+    priceRange: "₹600 – ₹2,500",
+    image: "https://thegharnish.com/cdn/shop/files/2_b87d8ca2-a58d-40d1-8e98-826e1ce07d6b.jpg?v=1725301485",
+  },
+  {
+    title: "Woven Baskets",
+    description: "Traditional woven storage baskets in natural materials for versatile organization.",
+    priceRange: "₹500 – ₹2,200",
+    image: "https://m.media-amazon.com/images/I/71IkCzYSgbL._AC_UF1000,1000_QL80_.jpg",
+  },
+]
+
+const homeEssentials = [
+  {
+    title: "Towels",
+    description: "Premium quality towels in various sizes and absorbency levels for bathroom and kitchen use.",
+    priceRange: "₹300 – ₹1,500",
+    image: "https://upload.wikimedia.org/wikipedia/commons/5/57/Zusammengelegte_Handt%C3%BCcher.jpg",
+  },
+  {
+    title: "Table Runner",
+    description: "Elegant table runners in various patterns and materials for dining table decoration.",
+    priceRange: "₹400 – ₹1,800",
+    image: "https://xcdn.next.co.uk/common/items/default/default/itemimages/3_4Ratio/product/lge/Q82847s.jpg?im=Resize,width=750",
+  },
+  {
+    title: "Shower Curtains",
+    description: "Waterproof and decorative shower curtains in multiple designs and sizes.",
+    priceRange: "₹600 – ₹2,500",
+    image: "https://m.media-amazon.com/images/I/81vRlb0G26L.jpg",
+  },
+  {
+    title: "Placemats",
+    description: "Protective and decorative placemats in various materials for dining table settings.",
+    priceRange: "₹200 – ₹800",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdTf7RXfOdM-UD1GKlJ5bXIO_Sm9CRzVcYqA&s",
   },
 ]
 
@@ -82,14 +217,14 @@ const services = [
 
 const materialStories = [
   {
-    title: "Wood & engineered",
-    detail: "Solid teak, sheesham, and MDF with certified finishes for durability, aesthetic appeal, and low VOC emissions.",
-    spec: "FSC-rated",
+    title: "Natural fibers",
+    detail: "Premium cotton, jute, and wool with eco-friendly processing for durability, comfort, and sustainable living.",
+    spec: "OEKO-TEX certified",
   },
   {
-    title: "Fabric & soft goods",
-    detail: "Performance linens, velvets, and outdoor-grade textiles with stain resistance and colorfastness ratings.",
-    spec: "Martindale 30k+",
+    title: "Performance textiles",
+    detail: "Advanced microfiber and blended materials with stain resistance, quick-dry properties, and colorfastness.",
+    spec: "Fade resistant",
   },
 ]
 
@@ -118,15 +253,15 @@ export default function ProductsPage() {
             <div className="max-w-3xl space-y-3">
               <p className="text-sm uppercase tracking-[0.4em] text-muted-foreground">Product portfolio</p>
               <h1 className="text-4xl leading-tight sm:text-5xl">
-                Comprehensive interior solutions for residential, commercial, and hospitality projects.
+                Premium home textiles and accessories for modern living spaces.
               </h1>
               <p className="text-muted-foreground">
-                Browse our core product categories below and connect with us for project-specific sourcing, competitive pricing, and tailored logistics support.
+                Explore our extensive collection of rugs, cushions, bathmats, throws, storage solutions, and home essentials. Quality craftsmanship meets contemporary design.
               </p>
             </div>
             <div className="flex gap-3">
               {[
-                { label: "Core categories", value: "Furniture + Lighting" },
+                { label: "Core categories", value: "Home Textiles" },
                 { label: "Import cycle", value: "4-8 weeks" },
               ].map((item) => (
                 <div key={item.label} className="rounded-2xl border border-border/60 px-6 py-5 text-center">
@@ -139,88 +274,56 @@ export default function ProductsPage() {
         </section>
 
         <section className="px-4 sm:px-6 lg:px-8">
-          <div className="mx-auto grid max-w-6xl gap-4 md:grid-cols-2">
-            <article className="rounded-[2.5rem] border border-border/70 bg-card/85 p-5">
-              <div className="flex items-center justify-between">
-                <div>
-                  <p className="text-xs uppercase tracking-[0.4em] text-muted-foreground">Segment</p>
-                  <h2 className="text-2xl font-semibold">Furniture</h2>
-                </div>
-                <span className="rounded-full border border-border/50 px-4 py-1 text-xs font-semibold uppercase tracking-[0.3em] text-muted-foreground">
-                  5 categories
-                </span>
-              </div>
-              <div className="mt-4 space-y-3">
-                {furniture.map((category) => (
-                  <div key={category.title} className="rounded-2xl border border-border/50 bg-background/70 p-4">
-                    <div className="relative mb-3 h-100 overflow-hidden rounded-2xl border border-border/40 bg-card/60">
-                      {category.image?.trim() ? (
-                        <Image
-                          src={category.image}
-                          alt={`${category.title} showcase`}
-                          fill
-                          sizes="(min-width: 1024px) 240px, 100vw"
-                          className="object-cover"
-                        />
-                      ) : (
-                        <div className="flex h-full items-center justify-center text-xs uppercase tracking-[0.4em] text-muted-foreground">
-                          Add image
-                        </div>
-                      )}
-                    </div>
-                    <div className="flex items-center justify-between">
-                      <h3 className="text-lg font-semibold">{category.title}</h3>
-                      <span className="text-xs uppercase tracking-[0.3em] text-muted-foreground">{category.priceRange}</span>
-                    </div>
-                    <p className="mt-2 text-sm text-muted-foreground">{category.description}</p>
-                    <Link href="/contact" className="mt-3 inline-flex text-sm font-medium text-accent underline-offset-4 hover:underline">
-                      Enquire
-                    </Link>
-                  </div>
-                ))}
-              </div>
-            </article>
-
-            <article className="rounded-[2.5rem] border border-border/70 bg-card/85 p-5">
-              <div className="flex items-center justify-between">
-                <div>
-                  <p className="text-xs uppercase tracking-[0.4em] text-muted-foreground">Segment</p>
-                  <h2 className="text-2xl font-semibold">Lighting & Décor</h2>
-                </div>
-                <span className="rounded-full border border-border/50 px-4 py-1 text-xs font-semibold uppercase tracking-[0.3em] text-muted-foreground">
-                  5 categories
-                </span>
-              </div>
-              <div className="mt-4 space-y-3">
-                {lightingDecor.map((category) => (
-                  <div key={category.title} className="rounded-2xl border border-border/50 bg-background/70 p-4">
-                    <div className="relative mb-3 h-100 overflow-hidden rounded-2xl border border-border/40 bg-card/60">
-                      {category.image?.trim() ? (
-                        <Image
-                          src={category.image}
-                          alt={`${category.title} showcase`}
-                          fill
-                          sizes="(min-width: 1024px) 240px, 100vw"
-                          className="object-cover"
-                        />
-                      ) : (
-                        <div className="flex h-full items-center justify-center text-xs uppercase tracking-[0.4em] text-muted-foreground">
-                          Add image
-                        </div>
-                      )}
-                    </div>
-                    <div className="flex items-center justify-between">
-                      <h3 className="text-lg font-semibold">{category.title}</h3>
-                      <span className="text-xs uppercase tracking-[0.3em] text-muted-foreground">{category.priceRange}</span>
-                    </div>
-                    <p className="mt-2 text-sm text-muted-foreground">{category.description}</p>
-                    <Link href="/contact" className="mt-3 inline-flex text-sm font-medium text-accent underline-offset-4 hover:underline">
-                      Enquire
-                    </Link>
-                  </div>
-                ))}
-              </div>
-            </article>
+          <div className="mx-auto max-w-6xl space-y-6">
+            <AccordionSection
+              title="Rugs"
+              subtitle="Premium floor coverings in various styles and materials"
+              count={5}
+              products={rugs}
+              defaultOpen={true}
+            />
+            
+            <AccordionSection
+              title="Cushions"
+              subtitle="Comfort and style for every living space"
+              count={5}
+              products={cushions}
+            />
+            
+            <AccordionSection
+              title="Bathmats"
+              subtitle="Complete bathroom textile solutions"
+              count={11}
+              products={bathmats}
+            />
+            
+            <AccordionSection
+              title="Throws"
+              subtitle="Cozy textiles for warmth and decoration"
+              count={3}
+              products={throws}
+            />
+            
+            <AccordionSection
+              title="Poufs & Stools"
+              subtitle="Functional seating and storage solutions"
+              count={4}
+              products={poufsStorage}
+            />
+            
+            <AccordionSection
+              title="Storage"
+              subtitle="Stylish organization with natural materials"
+              count={3}
+              products={storage}
+            />
+            
+            <AccordionSection
+              title="Home Essentials"
+              subtitle="Daily use textiles for modern living"
+              count={4}
+              products={homeEssentials}
+            />
           </div>
         </section>
 
@@ -251,10 +354,10 @@ export default function ProductsPage() {
               <p className="text-sm uppercase tracking-[0.4em] text-muted-foreground">Quality standards</p>
               <h3 className="mt-3 text-2xl">Certifications and assurance</h3>
               <ul className="mt-3 space-y-3 text-sm text-muted-foreground">
-                <li>- FSC-certified wood and low-VOC finishes on furniture and cabinetry.</li>
-                <li>- Structural load testing and joinery inspections for dining and seating categories.</li>
-                <li>- LED-rated lighting with energy-efficiency labels and 3-year replacement warranties.</li>
-                <li>- Fabric fire-retardancy ratings (BS5852) and stain-resistance treatment documentation.</li>
+                <li>- OEKO-TEX certified fabrics ensuring harmful substance-free textiles for safe home use.</li>
+                <li>- Colorfastness testing and shrinkage control for long-lasting appearance and fit.</li>
+                <li>- Antimicrobial treatments on bathmats and towels with documented efficacy ratings.</li>
+                <li>- Durability testing for high-traffic items with wash cycle and wear resistance certification.</li>
               </ul>
             </div>
           </div>
